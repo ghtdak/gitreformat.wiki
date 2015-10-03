@@ -35,6 +35,14 @@ Even works when it gets complicated.
 
 At the heads, there is a corresponding <headname>-yapf
 
+[This asciicast](https://asciinema.org/a/27207) shows (kinda) how similar the commits are though all the formatting has changed.
+
 ### How to use
+Don't Merge!!
 
 Basically, you run it and then, should you choose, make one of the reformatted heads the new head.
+
+    git checkout master
+    git checkout -b master-legacy
+    git branch -f master master-yapf
+    git checkout master
