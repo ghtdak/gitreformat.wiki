@@ -1,25 +1,16 @@
-# Welcome to the gitreformat wiki!
+# Welcome to the GitReformat wiki!
 ======
-## Change your projects life. Rewrite history!!!
+## Rewrite history!!!
 
-Git blame, and more generally, the history of a project as viewed through git
- commits is critically useful.  Therefore, deciding to broadly reformat the
- project, say, to comply with PEP-8 has, the negative side effect of
- destroying much of the history exposed by blame.  Many projects,
- unfortunately, decide that the history is more valuable than clean readable
- code.
+Git blame, and more generally, the history of a project as viewed through git commits is critically useful.  Reformatting a projects code (to comply with PEP-8 for example) has, the unfortunate side effect of destroying much of the history exposed by blame.  Many projects, understandably, decide that the history is more valuable than the benefit enhanced code style provides,
 
 Ideally, we'd like to reformat yet maintain the Git annotations.
 
-Introducing the GitHistoricalReDisEntangler, or some other really fancy name.
+Introducing the **GitHistoricalReDisEntangler**, or some other really fancy name.
 
 ### How it works
 
-The entire point is to have "both kinds", reformatting and the existing annotation (git blame) history.  We can accomplish this by realizing that blame is entirely about commit and what changed.
-
-If we go back to every commit and apply formatting prior to checkin, the "commit-to-commit" history will be, essentially identical to the existing but with the formatting applied.
-
-However, we also need to go back in time... so we can apply the changes today but have them exist in the past.  Thanks to modern physics, we can exploit the temporal dislocation local to quantum entanglements to accomplish this (paper forthcoming).
+We want "both kinds" -- history and formatting. Realizing that blame annotation is derived from local changes at each git-commit.  If we transform (reformat) the code base immediately prior to each existing commit, locality and intent of each change will remain intact.
 
 We start at the beginning -- 'git init'.  Depth first search to the root, fork, and follow all the way back to the current HEAD (actually, all the heads)
 
@@ -35,7 +26,7 @@ Even works when it gets complicated.
 
 At the heads, there is a corresponding <headname>-yapf
 
-[This asciicast](https://asciinema.org/a/27207) shows (kinda) how similar the commits are though all the formatting has changed.
+**[This asciicast](https://asciinema.org/a/27207)** shows (kinda) how similar the commits are though all the formatting has changed.
 
 ### How to use
 Don't Merge!!
